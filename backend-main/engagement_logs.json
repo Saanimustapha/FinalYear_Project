@@ -1,0 +1,29 @@
+[
+    {
+        "timestamp": "07:59",
+        "face_id": "Dwayne Johnson",
+        "attention_score": 100,
+        "emotion": "sad",
+        "emotion_weight": 0.4,
+        "engagement_score": 0.76,
+        "duration": "0:03:17.444s"
+    },
+    {
+        "timestamp": "40:58",
+        "face_id": "Dwayne Johnson",
+        "attention_score": 100,
+        "emotion": "sad",
+        "emotion_weight": 0.4,
+        "engagement_score": 0.76,
+        "duration": "0:01:44.953s"
+    },
+    {
+        "timestamp": "24:31",
+        "face_id": "unknown",
+        "attention_score": 75.0,
+        "emotion": "angry",
+        "emotion_weight": 0.3,
+        "engagement_score": 0.57,
+        "duration": "0:02:59.993s"
+    }
+]

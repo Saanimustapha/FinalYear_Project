@@ -1,0 +1,10 @@
+# Ignore Python virtual environments
+venv/
+.venv/
+__pycache__
+models/__pycache__
+utils/__pycache__
+schemas/__pycache__
+routers/__pycache__
+students
+face_encoding
